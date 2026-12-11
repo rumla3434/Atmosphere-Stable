@@ -3,6 +3,9 @@
 大气层1.12.3最高支持NX-23.6.0系统，如果你一直使用我发布的包，以后的更新中没有特别的提醒，都是直接覆盖就完成大气层文件的升级。
 
 2026.12.11更新官方大气层1.12.3-master-48d32d177和Loader patch，由于hekate没更新emummc.kipm（不支持23.6.0虚拟系统，当前只能进23.6.0真实系统），虚拟系统暂时保持23.5.0，hekate更新可能也就一两天。更新Tesla的ovlmenu。
+
+<img src="https://github.com/rumla3434/Atmosphere-Stable/blob/master/AMS1.12.3.jpg?raw=true" align="center" width="70%" >
+
 虚拟系统已经是23.6.0，可以使用大气层1.12.3的fusee.bin加载进去，daybreak降级23.5.0。
 
 （1）大气层1.12.2+hekate6.5.5+sigpatch都最高支持23.5.0系统。国行的系统19.0.1或以下的必须通过tencent-switcher-gui.nro插件或者在Tesla的系统模块最下一栏把系统转区成“全球系统”后才能离线升级20.0.0+系统，否则进系统会有2162-0002（0x4a2）变砖错误，可启动Tesla菜单，在系统模块里国行按Y键改国际。需要启动Tesla菜单，可Hekate选择usb连电脑打开SD：atmosphere/，在config_templates/复制boot2.flag文件到contents/420000000007E51A/flags/就可以启动Tesla，可以自动变更为国际系统，不会报错。
